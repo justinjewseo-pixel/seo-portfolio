@@ -2,11 +2,11 @@
 
 Welcome to my SEO portfolio.
 
-## Website
-https://nutropac.com
-
-## Services
+I specialize in:
 - Guest Posting
 - Link Building
 - Content Writing
 - SEO Outreach
+
+Visit our website:
+https://nutropac.com
