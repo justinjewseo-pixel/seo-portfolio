@@ -8,5 +8,3 @@ I specialize in:
 - Content Writing
 - SEO Outreach
 
-Visit our website:
-https://nutropac.com
